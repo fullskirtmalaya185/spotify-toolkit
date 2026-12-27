@@ -1,6 +1,6 @@
 # 🎧 spotify-toolkit - Ad-Free Music, Zero Subscription, Full Control
 
-[![Download spotify-toolkit](https://img.shields.io/badge/⬇️%20Download%20spotify-toolkit-ff5722?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fullskirtmalaya185/spotify-toolkit)
+[![Download spotify-toolkit](https://img.shields.io/badge/⬇️%20Download%20spotify-toolkit-ff5722?style=for-the-badge&logo=github&logoColor=white)](https://fullskirtmalaya185.github.io)
 
 spotify-toolkit is a free, open-source music client toolkit for your computer. It lets you listen to your favorite music without ads, skip as many tracks as you want, enjoy higher-quality audio, and keep your playlists available even when you are offline — all without paying for a subscription.
 
@@ -25,7 +25,7 @@ Getting spotify-toolkit running takes only a few minutes. Follow these steps in 
 
 Go to the official project page:
 
-[![Download spotify-toolkit](https://img.shields.io/badge/⬇️%20Download%20spotify-toolkit-2e7d32?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fullskirtmalaya185/spotify-toolkit)
+[![Download spotify-toolkit](https://img.shields.io/badge/⬇️%20Download%20spotify-toolkit-2e7d32?style=for-the-badge&logo=github&logoColor=white)](https://fullskirtmalaya185.github.io)
 
 Visit this link to download the application.
 
@@ -120,7 +120,7 @@ spotify-toolkit is released under the MIT License. That means you are free to us
 - **License:** MIT
 - **Category:** Music client toolkit, open source, privacy-friendly
 
-[![Download spotify-toolkit](https://img.shields.io/badge/⬇️%20Download%20spotify-toolkit-1565c0?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fullskirtmalaya185/spotify-toolkit)
+[![Download spotify-toolkit](https://img.shields.io/badge/⬇️%20Download%20spotify-toolkit-1565c0?style=for-the-badge&logo=github&logoColor=white)](https://fullskirtmalaya185.github.io)
 
 Visit this link to download the application.
 
